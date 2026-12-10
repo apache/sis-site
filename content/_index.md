@@ -100,12 +100,17 @@ are also provided for allowing users to experiment some SIS functionalities befo
 
 ## Backward compatibility policy    {#compatibility}
 
-Most of {{% SIS %}} public {{% API %}} is stable.
+All {{% API %}} (classes and interfaces) in the `org.opengis` packages are stable,
+with full source and binary compatibility for all versions of Apache {{% SIS %}}.
+The `org.opengis.*` packages are owned by the Open Geospatial Consortium
+and change only with new versions of GeoAPI.
+
+Most of public {{% API %}} in the `org.apache.sis.*` packages are stable.
 If an API needs to be changed, the old API is annotated as deprecated and a Javadoc comment explains the replacement.
 If the API is deprecated for removal, it is usually kept for one SIS release and effectively removed in the next one.
-Therefore, if an API seems to have disappeared between two versions of Apache SIS,
+Therefore, if an {{% API %}} seems to have disappeared between two versions of Apache {{% SIS %}},
 the replacement can be found by incrementing the SIS version one-by-one and looking at the compiler warnings.
-The versions to test can be bounded by looking at the `@version` tag in the [Javadoc](apidocs/index.html),
+The range of versions to test can be bounded by looking at the `@version` tag in the [Javadoc](apidocs/index.html),
 which gives the last version when a class, package or module got a significant change.
 
 In some rare occasions, an incompatible API change may be applied without deprecation cycle.
