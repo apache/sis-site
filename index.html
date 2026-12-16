@@ -10,7 +10,7 @@
     <link rel="apple-touch-icon" href="./images/apple-touch-icon.png">
     <link rel="stylesheet" type="text/css" media="screen" href="./sis.css">
     <link rel="stylesheet" type="text/css" media="screen" href="./syntax.css">
-  	<meta name="generator" content="Hugo 0.169.0">
+  	<meta name="generator" content="Hugo 0.170.0">
 </head>
   <body>
     <header class="topbar">
@@ -156,12 +156,18 @@ provide instructions about developing with SIS.
 A <a href="./command-line.html">command-line tool</a> and a <a href="./javafx.html">JavaFX application</a>
 are also provided for allowing users to experiment some SIS functionalities before writing code.</p>
 <h2 id="compatibility">Backward compatibility policy</h2>
-<p>Most of <abbr title="Spatial Information System">SIS</abbr> public <abbr title="Application Programming Interface">API</abbr> is stable.
+<p>All <abbr title="Application Programming Interface">API</abbr> (classes and interfaces) in the <code>org.opengis.*</code> packages are stable,
+with full source and binary compatibility for all Apache <abbr title="Spatial Information System">SIS</abbr> 1.<em>x</em> versions.
+The <code>org.opengis.*</code> packages are owned by the Open Geospatial Consortium (OGC)
+and change only with new versions of GeoAPI.
+If any incompatible change happens in the <code>org.opengis</code> <abbr title="Application Programming Interface">API</abbr>,
+the Apache <abbr title="Spatial Information System">SIS</abbr> version number will be increased to 2.<em>x</em>.</p>
+<p>Most of public <abbr title="Application Programming Interface">API</abbr> in the <code>org.apache.sis.*</code> packages are stable.
 If an API needs to be changed, the old API is annotated as deprecated and a Javadoc comment explains the replacement.
 If the API is deprecated for removal, it is usually kept for one SIS release and effectively removed in the next one.
-Therefore, if an API seems to have disappeared between two versions of Apache SIS,
+Therefore, if an <abbr title="Application Programming Interface">API</abbr> seems to have disappeared between two versions of Apache <abbr title="Spatial Information System">SIS</abbr>,
 the replacement can be found by incrementing the SIS version one-by-one and looking at the compiler warnings.
-The versions to test can be bounded by looking at the <code>@version</code> tag in the <a href="apidocs/index.html">Javadoc</a>,
+The range of versions to test can be bounded by looking at the <code>@version</code> tag in the <a href="apidocs/index.html">Javadoc</a>,
 which gives the last version when a class, package or module got a significant change.</p>
 <p>In some rare occasions, an incompatible API change may be applied without deprecation cycle.
 It may happen when it is difficult to have the old and new API coexisting.
