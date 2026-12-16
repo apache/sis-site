@@ -100,10 +100,12 @@ are also provided for allowing users to experiment some SIS functionalities befo
 
 ## Backward compatibility policy    {#compatibility}
 
-All {{% API %}} (classes and interfaces) in the `org.opengis` packages are stable,
-with full source and binary compatibility for all versions of Apache {{% SIS %}}.
-The `org.opengis.*` packages are owned by the Open Geospatial Consortium
+All {{% API %}} (classes and interfaces) in the `org.opengis.*` packages are stable,
+with full source and binary compatibility for all Apache {{% SIS %}} 1._x_ versions.
+The `org.opengis.*` packages are owned by the Open Geospatial Consortium (OGC)
 and change only with new versions of GeoAPI.
+If any incompatible change happens in the `org.opengis` {{% API %}},
+the Apache {{% SIS %}} version number will be increased to 2._x_.
 
 Most of public {{% API %}} in the `org.apache.sis.*` packages are stable.
 If an API needs to be changed, the old API is annotated as deprecated and a Javadoc comment explains the replacement.

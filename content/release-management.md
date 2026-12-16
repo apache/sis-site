@@ -760,6 +760,8 @@ find . -name "*.xml" -type f -exec sed -i 's/[[:space:]]*$//' '{}' \;
 
 # Commit
 git add --all
+git reset    -- book/en/developer-guide.html
+git checkout -- book/en/developer-guide.html
 git commit --message "Staging web site for the SIS $NEW_VERSION release."
 git push
 ```
